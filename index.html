@@ -433,7 +433,7 @@ function toast(message, anchor){
 
 /* Состояние даты по часам устройства: locked — ещё не наступила, today — сегодня, past — прошла */
 /* ТЕСТ: сайт ведёт себя так, будто сегодня 14 декабря. Чтобы вернуть настоящие даты, поставьте TEST_TODAY = null */
-const TEST_TODAY = new Date(2026, 11, 14);
+const TEST_TODAY = null;
 function startOfToday(){ const n = TEST_TODAY || new Date(); return new Date(n.getFullYear(), n.getMonth(), n.getDate()); }
 function dayState(date){
   const today = startOfToday(), target = new Date(YEAR, MONTH, date);

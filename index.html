@@ -260,6 +260,7 @@ button,a{touch-action:manipulation}
 .today-bar p{font-size:1.0625rem;line-height:1.5}
 .today-bar strong{font-family:var(--serif);font-weight:400;color:var(--red)}
 .today-bar .button{min-height:48px}
+.today-progress{display:block;font-size:.875rem;color:var(--muted);margin-top:2px}
 .date-stamp[aria-disabled=true]{cursor:default}
 /* воскресенье: песочная марка с двойной рамкой */
 .rest-stamp{--stamp-bg:#d3cbb8;color:var(--ink)}
@@ -289,6 +290,8 @@ button,a{touch-action:manipulation}
 .toast{position:absolute;left:50%;top:0;transform:translateX(-50%);z-index:30;pointer-events:none;width:max-content;max-width:min(420px,calc(100vw - 32px));background:var(--ink);color:var(--milk);padding:14px 20px;font-size:.9375rem;line-height:1.5;text-align:center;box-shadow:0 6px 24px #0003}
 .toast[hidden]{display:none}
 @media(max-width:700px){.today-bar{padding:14px 16px}.today-bar .button{width:100%}}
+@media(max-width:700px){.postmark{left:6px;width:116px;height:116px;gap:4px}.postmark span{font-size:.4375rem;letter-spacing:.06em}.postmark b{font-size:1.35rem}.postmark::after{right:-34px;top:52px}}
+@media(max-width:370px){.postmark{left:10px;width:100px;height:100px;top:246px}.postmark span{font-size:.40625rem;letter-spacing:.04em}.postmark b{font-size:1.15rem}.postmark::after{width:32px;right:-28px;top:44px}}
 </style>
   
 </head>
@@ -453,7 +456,7 @@ function applyState(entry){
   button.setAttribute('aria-label', open
     ? `Открыть ${date} декабря${isRest && date !== 31 ? ', день отдыха' : ''}`
     : state === 'locked' ? `${date} декабря. Откроется в свой день` : `${date} декабря. День уже прошёл`);
-  button.querySelector('.stamp-action').textContent = !open ? (state === 'locked' ? 'Скоро' : 'Прошёл') : (expanded ? 'Закрыть' : 'Открыть');
+  button.querySelector('.stamp-action').textContent = !open ? (state === 'locked' ? 'Скоро' : (done.has(date) ? 'Сделано' : 'Прошёл')) : (expanded ? 'Закрыть' : 'Открыть');
   button.querySelector('.stamp-plus').textContent = !open ? '' : (expanded ? '−' : '+');
   const label = button.querySelector('.stamp-top > span:first-child');
   if (label) label.textContent = state === 'today' ? 'СЕГОДНЯ' : 'ДЕКАБРЬ';
@@ -501,8 +504,8 @@ function populatePanel(entry){
   updateComplete();
   complete.addEventListener('click', () => {
     done.has(date) ? done.delete(date) : done.add(date);
-    try { localStorage.setItem(storageKey, JSON.stringify([...done])); } catch {}
-    updateComplete();
+    saveDone();
+    updateComplete(); renderTodayBar();
     statusEl.textContent = done.has(date) ? `${date} декабря отмечено.` : `Отметка за ${date} декабря снята.`;
   });
   const note = text('span', 'panel-note', isRest || date === 31 ? 'Отдых — тоже важный шаг.' : '20 минут достаточно. Остальное — по желанию.');
@@ -577,7 +580,8 @@ function renderTodayBar(){
     todayBar.append(p);
   } else if (today <= last) {
     const d = today.getDate(), entry = entries.get(d);
-    const p = text('p'); p.append('Сегодня ', text('strong', '', `${d} декабря`), '. Ваше письмо ждёт.');
+    const p = text('p'); p.append('Сегодня ', text('strong', '', `${d} декабря`), done.has(d) ? '. Отмечено ✓' : '. Ваше письмо ждёт.');
+    if (done.size) p.append(text('span', 'today-progress', `Отмечено дней: ${done.size} из 22`));
     const btn = text('button', 'button primary', 'Открыть сегодняшнее письмо'); btn.type = 'button';
     btn.addEventListener('click', () => {
       if (entry.button.getAttribute('aria-expanded') !== 'true') openDay(entry, {scroll: false});
@@ -586,7 +590,7 @@ function renderTodayBar(){
     });
     todayBar.append(p, btn);
   } else {
-    todayBar.append(text('p', '', 'Календарь завершён.'));
+    todayBar.append(text('p', '', done.size ? `Календарь завершён. Вы отметили дней: ${done.size} из 22.` : 'Календарь завершён.'));
   }
 }
 renderTodayBar();
@@ -630,6 +634,27 @@ if (embedded) {
   window.addEventListener('resize', reportHeight);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(reportHeight);
   reportHeight();
+}
+
+/* Сохранение отметок. Внутри Тильды основное хранилище — страница Тильды (браузеры ограничивают память у встроенных сайтов) */
+function saveDone(){
+  const list = [...done];
+  try { localStorage.setItem(storageKey, JSON.stringify(list)); } catch {}
+  postParent({type: 'save', key: storageKey, done: list});
+}
+if (embedded) {
+  window.addEventListener('message', event => {
+    if (event.source !== window.parent) return;
+    const d = event.data;
+    if (!d || d.source !== 'advent-host' || d.type !== 'state' || !Array.isArray(d.done)) return;
+    let changed = false;
+    d.done.forEach(n => { if (Number.isInteger(n) && n >= 10 && n <= 31 && !done.has(n)) { done.add(n); changed = true; } });
+    if (!changed) return;
+    try { localStorage.setItem(storageKey, JSON.stringify([...done])); } catch {}
+    entries.forEach(e => { if (e.button.getAttribute('aria-expanded') !== 'true') applyState(e); else e.button.classList.toggle('is-done', done.has(e.date)); });
+    renderTodayBar();
+  });
+  postParent({type: 'get', key: storageKey});
 }
 
 </script>

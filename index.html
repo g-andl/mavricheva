@@ -258,23 +258,31 @@ button,a{touch-action:manipulation}
 .today-bar strong{font-family:var(--serif);font-weight:400;color:var(--red)}
 .today-bar .button{min-height:48px}
 .date-stamp[aria-disabled=true]{cursor:default}
+/* воскресенье: песочная марка с двойной рамкой */
+.rest-stamp{--stamp-bg:#d3cbb8;color:var(--ink)}
+.rest-stamp .stamp-inner{border:3px double #8f8777}
+.rest-stamp .done-mark{color:var(--red)}
+/* будущие даты */
 .date-stamp.is-locked{--stamp-bg:#ebe7dd;color:#67645e}
-.date-stamp.is-locked .stamp-inner{border-style:dashed;border-color:#b9b3a6}
+.date-stamp.is-locked .stamp-inner{border:1px dashed #b9b3a6}
 .date-stamp.is-locked .date-number{opacity:.7}
-.rest-stamp.is-locked{--stamp-bg:#d9aaa4;color:#5b2623}
-.rest-stamp.is-locked .stamp-inner{border-color:#b9807a}
+.rest-stamp.is-locked{--stamp-bg:#e3dccd}
+.rest-stamp.is-locked .stamp-inner{border:3px double #c2bbab}
+/* прошедшие даты */
 .date-stamp.is-past{--stamp-bg:#e1dccf;color:#6b675f}
-.rest-stamp.is-past{--stamp-bg:#cf9a94;color:#5b2623}
-.date-stamp.is-today:not(.rest-stamp){--stamp-bg:#f8f4ea}
-.date-stamp.is-today:not(.rest-stamp) .stamp-inner{border:2px solid var(--red)}
-.date-stamp.is-today:not(.rest-stamp) .stamp-top>span:first-child{color:var(--red);font-weight:600}
+.rest-stamp.is-past{--stamp-bg:#d3cbb8;color:#5f5a50}
+/* сегодня: красная марка */
+.date-stamp.is-today{--stamp-bg:var(--red);color:var(--milk)}
+.date-stamp.is-today .stamp-inner{border:1px solid #e4b7a785}
+.date-stamp.is-today .done-mark{color:var(--milk)}
+/* открытая дата */
 .date-stamp.is-open{--stamp-bg:var(--ink);color:var(--milk)}
-.date-stamp.is-open .stamp-inner{border-color:#f3efe66b}
-.date-stamp.is-open .stamp-top>span:first-child{color:var(--milk)}
-.date-stamp.is-open.is-today:not(.rest-stamp){--stamp-bg:var(--ink);color:var(--milk)}
-.date-stamp.is-open.is-today:not(.rest-stamp) .stamp-inner{border:1px solid #f3efe66b}
-.date-stamp.is-open.is-today:not(.rest-stamp) .stamp-top>span:first-child{color:var(--milk)}
-.rest-stamp.is-open{--stamp-bg:var(--ink)}
+.date-stamp.is-open .stamp-inner{border:1px solid #f3efe66b}
+.date-stamp.is-open .done-mark{color:var(--milk)}
+.date-stamp.is-today.is-open{--stamp-bg:var(--red-dark)}
+@media(hover:hover){.rest-stamp:not(.is-open):not([aria-disabled=true]):hover{--stamp-bg:#c9c0ab}.date-stamp.is-today:not(.is-open):not([aria-disabled=true]):hover{--stamp-bg:var(--red-dark)}}
+.legend-stamp.rest{background:#d3cbb8;border:3px double #8f8777}
+.legend-stamp.today{background:var(--red);border-color:var(--red)}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:30;max-width:min(420px,calc(100% - 32px));background:var(--ink);color:var(--milk);padding:14px 20px;font-size:.9375rem;line-height:1.5;text-align:center;box-shadow:0 6px 24px #0003}
 .toast[hidden]{display:none}
 @media(max-width:700px){.today-bar{padding:14px 16px}.today-bar .button{width:100%}}
@@ -302,7 +310,7 @@ button,a{touch-action:manipulation}
         <div class="back-letter" aria-hidden="true"><span>Кому: себе, любимой</span><i>В новый год<br>берём лёгкость.</i><span>Декабрь, с любовью</span></div>
         <figure class="portrait-stamp">
           <div class="portrait-topline"><span>КОД ЛЕГЕНДЫ</span><span>2026</span></div>
-          <div class="portrait-image"><img src="image1.png" alt="Ана Мавричева" width="1920" height="1560" fetchpriority="high"></div>
+          <div class="portrait-image"><img src="image1.webp" alt="Ана Мавричева" width="1000" height="806" fetchpriority="high"></div>
           <figcaption><span>ВАМ ДАРИТ ПОДАРКИ</span><strong>Ана Мавричева</strong></figcaption>
         </figure>
         <div class="postmark" aria-hidden="true"><span>ПОЧТА ЛЁГКОСТИ</span><b>10 — 31</b><span>ДЕКАБРЯ · 2026</span></div>
@@ -320,7 +328,7 @@ button,a{touch-action:manipulation}
 
     <section class="calendar-section wrap" id="calendar" aria-labelledby="calendar-title">
       <div class="section-intro"><div><p class="eyebrow red">ВАШ ПРЕДНОВОГОДНИЙ ПОДАРОК</p><h2 id="calendar-title">Календарь <em>лёгкости</em></h2></div><p>Нажмите на дату, чтобы открыть задание.<br>Один день. Один небольшой шаг. В&nbsp;своём ритме.</p></div>
-      <div class="calendar-legend"><span><i class="legend-stamp" aria-hidden="true"></i> Дата — это маленькое письмо для вас</span><span><i class="legend-stamp rest" aria-hidden="true"></i> Воскресенье — отдыхаем</span><span><i class="legend-stamp lock" aria-hidden="true"></i> Откроется в свой день</span></div>
+      <div class="calendar-legend"><span><i class="legend-stamp" aria-hidden="true"></i> Дата — это маленькое письмо для вас</span><span><i class="legend-stamp rest" aria-hidden="true"></i> Воскресенье — отдыхаем</span><span><i class="legend-stamp today" aria-hidden="true"></i> Сегодня</span><span><i class="legend-stamp lock" aria-hidden="true"></i> Откроется в свой день</span></div>
       <div class="today-bar" id="today-bar"></div>
       <noscript><p class="noscript-note">Чтобы открывать задания по датам, включите JavaScript в браузере.</p></noscript>
       <div id="calendar-weeks"></div>
@@ -403,7 +411,9 @@ function toast(message){
 }
 
 /* Состояние даты по часам устройства: locked — ещё не наступила, today — сегодня, past — прошла */
-function startOfToday(){ const n = new Date(); return new Date(n.getFullYear(), n.getMonth(), n.getDate()); }
+/* ТЕСТ: сайт ведёт себя так, будто сегодня 14 декабря. Чтобы вернуть настоящие даты, поставьте TEST_TODAY = null */
+const TEST_TODAY = new Date(2026, 11, 14);
+function startOfToday(){ const n = TEST_TODAY || new Date(); return new Date(n.getFullYear(), n.getMonth(), n.getDate()); }
 function dayState(date){
   const today = startOfToday(), target = new Date(YEAR, MONTH, date);
   if (target > today) return 'locked';
@@ -488,7 +498,7 @@ function populatePanel(entry){
 function openDay(entry, {scroll = true} = {}){
   const state = dayState(entry.date);
   if (!canOpen(state)) {
-    toast(state === 'locked' ? `Это письмо откроется ${entry.date} декабря.` : 'Этот день уже прошёл. Продолжайте с сегодняшней даты.');
+    toast(state === 'locked' ? (entry.isRest && entry.date !== 31 ? `Воскресенье, ${entry.date} декабря — день отдыха. Откроется в свой день.` : `Это письмо откроется ${entry.date} декабря.`) : 'Этот день уже прошёл. Продолжайте с сегодняшней даты.');
     return;
   }
   const wasOpen = entry.button.getAttribute('aria-expanded') === 'true';

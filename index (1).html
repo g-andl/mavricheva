@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3efe6">
+  <title>21 день до лёгкости — адвент Аны Мавричевой</title>
+  <meta name="description" content="Предновогодний подарок от Аны Мавричевой. 21 день маленьких шагов к лёгкости и 31 декабря для себя. Открывайте календарь с 10 по 31 декабря.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iNiIgZmlsbD0iI2E1MmIyOSIvPjx0ZXh0IHg9IjMyIiB5PSI0NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ikdlb3JnaWEiIGZvbnQtc2l6ZT0iNDIiIGZpbGw9IiNmNWYwZTUiPjIxPC90ZXh0Pjwvc3ZnPg==">
+  <style>
+@font-face{font-family:Prata;src:url("font1.ttf") format('truetype');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:Golos;src:url("font2.ttf") format('truetype');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:Golos;src:url("font3.ttf") format('truetype');font-style:normal;font-weight:500;font-display:swap}
+@font-face{font-family:Golos;src:url("font4.ttf") format('truetype');font-style:normal;font-weight:600;font-display:swap}
+@font-face{font-family:Golos;src:url("font5.ttf") format('truetype');font-style:normal;font-weight:700;font-display:swap}
+:root{--milk:#f3efe6;--ink:#2e2e2c;--red:#a12c2b;--red-dark:#832323;--paper:#e6e1d6;--line:#c9c4ba;--muted:#66635e;--serif:Prata,Georgia,serif;--sans:Golos,Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:32px}
+body{margin:0;background:var(--milk);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+body::after{content:'';position:fixed;inset:0;background:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxODAiIGhlaWdodD0iMTgwIj48ZmlsdGVyIGlkPSJuIj48ZmVUdXJidWxlbmNlIHR5cGU9ImZyYWN0YWxOb2lzZSIgYmFzZUZyZXF1ZW5jeT0iLjg1IiBudW1PY3RhdmVzPSIzIiBzdGl0Y2hUaWxlcz0ic3RpdGNoIi8+PC9maWx0ZXI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsdGVyPSJ1cmwoI24pIiBvcGFjaXR5PSIuNCIvPjwvc3ZnPg==");opacity:.1;pointer-events:none;z-index:10}
+::selection{background:var(--red);color:var(--milk)}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+button,a{-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset:6px}
+button:disabled{cursor:default}
+img{display:block;max-width:100%}
+p,h1,h2,h3,figure{margin:0}
+h1,h2,h3{font-weight:400}
+h1,h2,h3,.brand{font-family:var(--serif)}
+em{font-style:normal;color:var(--red)}
+.wrap{width:min(1240px,calc(100% - 104px));margin-inline:auto}
+.eyebrow{font-size:.8125rem;font-weight:500;line-height:1.5;letter-spacing:.13em;text-transform:uppercase}
+.red{color:var(--red)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip-link{position:fixed;top:-100px;left:20px;z-index:30;background:var(--milk);padding:12px 20px;box-shadow:0 2px 10px #0002}
+.skip-link:focus{top:12px}
+.masthead{display:flex;align-items:center;gap:40px;padding-block:25px 22px;border-bottom:1px solid var(--ink)}
+.brand{font-size:1.3125rem;line-height:1.17;letter-spacing:.065em;flex-shrink:0}
+.brand span{display:block}
+.edition{padding-left:28px;border-left:1px solid var(--line);font-size:.6875rem;line-height:1.65;letter-spacing:.12em}
+.masthead nav{display:flex;align-items:center;gap:31px;margin-left:auto;font-size:.875rem}
+.masthead nav a{position:relative;padding-block:8px}
+.masthead nav a::after{content:'';position:absolute;bottom:2px;left:0;right:0;height:1px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .2s}
+.masthead nav a:hover{color:var(--red)}
+.masthead nav a:hover::after{transform:scaleX(1)}
+.issue-date{font-size:.75rem;letter-spacing:.1em;margin-left:10px}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;column-gap:34px;padding-top:57px;position:relative}
+.hero-copy{padding-top:8px;position:relative;z-index:1}
+.hero-eyebrow{display:flex;align-items:center;gap:12px;color:var(--red);margin-bottom:30px}
+.little-star{font-family:Georgia,serif;font-size:27px;font-weight:400;line-height:1}
+h1{letter-spacing:-.065em;line-height:1.18}
+.hero-first{display:block;font-size:clamp(84px,9.3vw,132px);white-space:nowrap}
+.hero-second{display:block;font-size:clamp(58px,6.65vw,93px);white-space:nowrap;margin-top:3px;letter-spacing:-.055em}
+.hero-second em{position:relative;display:inline-block}
+.hero-second em::after{content:'';position:absolute;left:2px;right:0;bottom:-5px;height:11px;border-top:1.5px solid var(--red);border-radius:50%;transform:rotate(-1.5deg)}
+.hero-deck{font-size:1.0625rem;line-height:1.75;margin-top:36px;max-width:530px}
+.hero-action{display:flex;align-items:center;gap:25px;margin-top:29px}
+.button{display:inline-flex;justify-content:center;align-items:center;min-height:54px;padding:15px 28px;border:1px solid transparent;font-size:.9375rem;font-weight:500;transition:background .2s,transform .2s}
+.button.primary{background:var(--red);color:var(--milk)}
+.button.primary:hover{background:var(--red-dark);transform:translateY(-2px)}
+.hero-action>span{font-size:.8125rem;line-height:1.65;color:var(--muted)}
+.hero-art{position:relative;padding:15px 0 0 60px;max-width:430px;justify-self:end;width:100%}
+.back-letter{background:#e2dccf;position:absolute;inset:5px 25px 115px 15px;transform:rotate(-9deg);display:flex;flex-direction:column;justify-content:space-between;padding:27px 25px;box-shadow:1px 5px 14px #4c3a2521;border:1px solid #d6cec0}
+.back-letter span{font-size:11px;letter-spacing:.04em;border-bottom:1px solid #b1aa9b;padding-bottom:7px}
+.back-letter i{font:24px/1.6 var(--serif)}
+.portrait-stamp{position:relative;background:var(--red);padding:18px 18px 20px;mask:url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxODAgMjE2IiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIj48cGF0aCBkPSJNMCAwSDE4MFYyMTZIMFpNNC4zIDBhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNMjIuMyAwYTQuNyA0LjcgMCAxIDAgOS40IDBhNC43IDQuNyAwIDEgMCAtOS40IDBaTTQwLjMgMGE0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWk01OC4zIDBhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNNzYuMyAwYTQuNyA0LjcgMCAxIDAgOS40IDBhNC43IDQuNyAwIDEgMCAtOS40IDBaTTk0LjMgMGE0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWk0xMTIuMyAwYTQuNyA0LjcgMCAxIDAgOS40IDBhNC43IDQuNyAwIDEgMCAtOS40IDBaTTEzMC4zIDBhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNMTQ4LjMgMGE0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWk0xNjYuMyAwYTQuNyA0LjcgMCAxIDAgOS40IDBhNC43IDQuNyAwIDEgMCAtOS40IDBaTTQuMyAyMTZhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNMjIuMyAyMTZhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNNDAuMyAyMTZhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNNTguMyAyMTZhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNNzYuMyAyMTZhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNOTQuMyAyMTZhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNMTEyLjMgMjE2YTQuNyA0LjcgMCAxIDAgOS40IDBhNC43IDQuNyAwIDEgMCAtOS40IDBaTTEzMC4zIDIxNmE0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWk0xNDguMyAyMTZhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNMTY2LjMgMjE2YTQuNyA0LjcgMCAxIDAgOS40IDBhNC43IDQuNyAwIDEgMCAtOS40IDBaTS00LjcgOWE0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWk0tNC43IDI3YTQuNyA0LjcgMCAxIDAgOS40IDBhNC43IDQuNyAwIDEgMCAtOS40IDBaTS00LjcgNDVhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNLTQuNyA2M2E0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWk0tNC43IDgxYTQuNyA0LjcgMCAxIDAgOS40IDBhNC43IDQuNyAwIDEgMCAtOS40IDBaTS00LjcgOTlhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNLTQuNyAxMTdhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNLTQuNyAxMzVhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNLTQuNyAxNTNhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNLTQuNyAxNzFhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNLTQuNyAxODlhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNLTQuNyAyMDdhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNMTc1LjMgOWE0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWk0xNzUuMyAyN2E0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWk0xNzUuMyA0NWE0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWk0xNzUuMyA2M2E0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWk0xNzUuMyA4MWE0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWk0xNzUuMyA5OWE0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWk0xNzUuMyAxMTdhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNMTc1LjMgMTM1YTQuNyA0LjcgMCAxIDAgOS40IDBhNC43IDQuNyAwIDEgMCAtOS40IDBaTTE3NS4zIDE1M2E0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWk0xNzUuMyAxNzFhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNMTc1LjMgMTg5YTQuNyA0LjcgMCAxIDAgOS40IDBhNC43IDQuNyAwIDEgMCAtOS40IDBaTTE3NS4zIDIwN2E0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWiIgZmlsbD0iYmxhY2siIGZpbGwtcnVsZT0iZXZlbm9kZCIvPjwvc3ZnPg==') center/100% 100% no-repeat;transform:rotate(4deg);z-index:1;color:var(--milk)}
+.portrait-topline{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #f3efe650;padding:0 4px 9px;font-size:.625rem;letter-spacing:.14em}
+.portrait-image{position:relative;height:318px;overflow:hidden;background:var(--red);border-inline:1px solid #f3efe64a;margin-top:12px}
+.portrait-image img{width:100%;height:100%;object-fit:cover;object-position:49% 50%;filter:grayscale(1);mix-blend-mode:normal;transform:scale(1.03)}
+.portrait-stamp figcaption{text-align:center;border:1px solid #f3efe64a;border-top:0;padding:16px 3px 4px}
+.portrait-stamp figcaption span{display:block;font-size:.625rem;letter-spacing:.13em;margin-bottom:8px}
+.portrait-stamp figcaption strong{font:1.6rem/1.3 var(--serif);display:block}
+.postmark{position:absolute;width:138px;height:138px;left:-3px;top:302px;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;border:1.5px solid var(--ink);outline:1px solid var(--ink);outline-offset:-7px;border-radius:50%;color:var(--ink);transform:rotate(-18deg);background:#f3efe6e8}
+.postmark b{font:1.9rem/1.2 var(--serif);border-block:1px solid var(--ink);padding-block:3px}
+.postmark span{font-size:.5625rem;letter-spacing:.12em}
+.postmark::after{content:'';width:65px;height:25px;position:absolute;right:-58px;top:64px;border-block:1px solid var(--ink);background:repeating-linear-gradient(0deg,transparent 0 7px,var(--ink) 7px 8px);opacity:.7}
+.expert-caption{text-align:right;font-size:.75rem;line-height:1.7;margin-top:26px;margin-right:8px;color:var(--muted)}
+.hero-bottom{grid-column:1/-1;display:flex;justify-content:space-between;border-top:1px solid var(--line);border-bottom:1px solid var(--ink);padding-block:17px;margin-top:45px;font-size:.75rem;letter-spacing:.09em}
+.hero-bottom span+span::before{content:'✳';margin-right:50px;color:var(--red);font-size:16px}
+.letter-section{position:relative;margin-top:72px;margin-bottom:75px}
+.letter-section::before{content:'';position:absolute;inset:0;background:#e8e3d8;clip-path:polygon(0 1%,2% 2%,5% .6%,8% 1.8%,10% 1%,13% 2%,16% .4%,19% 1.6%,22% .8%,24% 2%,27% .5%,30% 1.8%,34% .4%,37% 1.6%,41% .6%,44% 1.4%,47% .4%,50% 1.6%,54% .6%,57% 1.9%,61% .6%,64% 1.8%,67% .7%,70% 1.6%,73% .2%,77% 1.8%,81% .8%,84% 1.8%,88% .5%,91% 1.7%,95% .6%,98% 1.5%,100% .5%,100% 98.5%,96% 99.3%,94% 98.2%,90% 99.3%,87% 98.3%,84% 99.6%,80% 98.1%,78% 99.6%,74% 98.5%,71% 99.2%,68% 98.4%,64% 99.6%,61% 98.3%,59% 99.4%,55% 98.5%,51% 99.5%,48% 98.3%,45% 99.6%,42% 98.6%,38% 99.4%,35% 98.5%,32% 99.4%,28% 98.4%,24% 99.6%,21% 98.3%,17% 99.6%,14% 98.4%,10% 99.5%,6% 98.2%,3% 99.4%,0 98.4%)}
+.letter-layout{position:relative;display:grid;grid-template-columns:1fr 1.4fr;gap:100px;padding-block:68px 65px}
+.letter-heading{position:relative}
+.letter-heading .eyebrow{margin-bottom:26px}
+.letter-heading h2{font-size:2.55rem;line-height:1.4;letter-spacing:-.025em}
+.letter-star{position:absolute;right:15px;bottom:15px;color:var(--red);font-size:74px;line-height:1;font-family:Georgia,serif;transform:rotate(14deg)}
+.letter-body{padding-top:3px}
+.letter-body>p{margin-bottom:17px;max-width:620px}
+.letter-body .letter-lead{font:1.32rem/1.65 var(--serif);margin-bottom:20px}
+.letter-sign{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin-top:26px;color:var(--red)}
+.letter-sign>span:first-child{font-size:.8125rem;color:var(--muted)}
+.letter-sign b{font:1.4rem/1.4 var(--serif)}
+.letter-sign .heart{font:36px/1 Georgia,serif;transform:rotate(-15deg);margin-left:7px}
+.calendar-section{padding-top:8px}
+.section-intro{display:flex;align-items:flex-end;justify-content:space-between;gap:35px}
+.section-intro .eyebrow{margin-bottom:15px}
+.section-intro h2{font-size:3.1rem;line-height:1.3;letter-spacing:-.035em}
+.section-intro>p{font-size:.875rem;line-height:1.85;padding-bottom:7px;color:var(--muted);max-width:370px}
+.calendar-legend{display:flex;align-items:center;gap:35px;border-block:1px solid var(--line);padding-block:15px;margin-top:30px;font-size:.75rem;color:var(--muted)}
+.calendar-legend>span{display:flex;align-items:center;gap:9px}
+.legend-stamp{display:inline-block;background:var(--paper);width:18px;height:22px;border:1px dashed var(--muted)}
+.legend-stamp.rest{background:var(--red);border-color:var(--red)}
+.week{padding-top:40px}
+.week-meta{display:flex;justify-content:space-between;align-items:center;gap:18px}
+.week-meta .eyebrow{font-size:.75rem;color:var(--red)}
+.week-range{font-size:.8125rem;color:var(--muted);line-height:1.5}
+.week-title{font-size:2rem;line-height:1.4;letter-spacing:-.025em;margin-top:10px;margin-bottom:25px}
+.dates-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:13px}
+.date-stamp{--stamp-bg:var(--paper);border:0;position:relative;padding:10px;background:var(--stamp-bg);width:100%;mask:url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxODAgMjE2IiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIj48cGF0aCBkPSJNMCAwSDE4MFYyMTZIMFpNNC4zIDBhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNMjIuMyAwYTQuNyA0LjcgMCAxIDAgOS40IDBhNC43IDQuNyAwIDEgMCAtOS40IDBaTTQwLjMgMGE0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWk01OC4zIDBhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNNzYuMyAwYTQuNyA0LjcgMCAxIDAgOS40IDBhNC43IDQuNyAwIDEgMCAtOS40IDBaTTk0LjMgMGE0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWk0xMTIuMyAwYTQuNyA0LjcgMCAxIDAgOS40IDBhNC43IDQuNyAwIDEgMCAtOS40IDBaTTEzMC4zIDBhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNMTQ4LjMgMGE0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWk0xNjYuMyAwYTQuNyA0LjcgMCAxIDAgOS40IDBhNC43IDQuNyAwIDEgMCAtOS40IDBaTTQuMyAyMTZhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNMjIuMyAyMTZhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNNDAuMyAyMTZhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNNTguMyAyMTZhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNNzYuMyAyMTZhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNOTQuMyAyMTZhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNMTEyLjMgMjE2YTQuNyA0LjcgMCAxIDAgOS40IDBhNC43IDQuNyAwIDEgMCAtOS40IDBaTTEzMC4zIDIxNmE0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWk0xNDguMyAyMTZhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNMTY2LjMgMjE2YTQuNyA0LjcgMCAxIDAgOS40IDBhNC43IDQuNyAwIDEgMCAtOS40IDBaTS00LjcgOWE0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWk0tNC43IDI3YTQuNyA0LjcgMCAxIDAgOS40IDBhNC43IDQuNyAwIDEgMCAtOS40IDBaTS00LjcgNDVhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNLTQuNyA2M2E0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWk0tNC43IDgxYTQuNyA0LjcgMCAxIDAgOS40IDBhNC43IDQuNyAwIDEgMCAtOS40IDBaTS00LjcgOTlhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNLTQuNyAxMTdhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNLTQuNyAxMzVhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNLTQuNyAxNTNhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNLTQuNyAxNzFhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNLTQuNyAxODlhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNLTQuNyAyMDdhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNMTc1LjMgOWE0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWk0xNzUuMyAyN2E0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWk0xNzUuMyA0NWE0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWk0xNzUuMyA2M2E0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWk0xNzUuMyA4MWE0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWk0xNzUuMyA5OWE0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWk0xNzUuMyAxMTdhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNMTc1LjMgMTM1YTQuNyA0LjcgMCAxIDAgOS40IDBhNC43IDQuNyAwIDEgMCAtOS40IDBaTTE3NS4zIDE1M2E0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWk0xNzUuMyAxNzFhNC43IDQuNyAwIDEgMCA5LjQgMGE0LjcgNC43IDAgMSAwIC05LjQgMFpNMTc1LjMgMTg5YTQuNyA0LjcgMCAxIDAgOS40IDBhNC43IDQuNyAwIDEgMCAtOS40IDBaTTE3NS4zIDIwN2E0LjcgNC43IDAgMSAwIDkuNCAwYTQuNyA0LjcgMCAxIDAgLTkuNCAwWiIgZmlsbD0iYmxhY2siIGZpbGwtcnVsZT0iZXZlbm9kZCIvPjwvc3ZnPg==') center/100% 100% no-repeat;text-align:left;transition:background .2s,color .2s,transform .2s}
+.date-stamp:hover{--stamp-bg:#d9d2c4;transform:translateY(-5px)}
+.date-stamp:focus-visible{--stamp-bg:#d9d2c4;outline:none}
+.date-stamp:focus-visible .stamp-inner{outline:2px solid var(--red);outline-offset:-3px}
+.stamp-inner{display:flex;flex-direction:column;position:relative;min-height:167px;padding:10px;border:1px solid #aca596}
+.stamp-top{display:flex;justify-content:space-between;align-items:center;gap:3px;font-size:.625rem;letter-spacing:.035em;font-weight:500}
+.stamp-top>span:last-child{font-size:.75rem}
+.date-number{display:block;text-align:center;font:4.25rem/1.2 var(--serif);letter-spacing:-.065em;margin-top:10px;margin-left:-3px}
+.stamp-bottom{display:flex;justify-content:space-between;align-items:center;font-size:.625rem;letter-spacing:.07em;margin-top:auto;padding-top:7px}
+.stamp-plus,.stamp-bottom>span:last-child{font-size:1.125rem;line-height:1;font-weight:400}
+.rest-stamp{--stamp-bg:var(--red);color:var(--milk)}
+.rest-stamp .stamp-inner{border-color:#e4b7a785}
+.rest-stamp:hover{--stamp-bg:var(--red-dark)}
+.date-stamp.is-open{--stamp-bg:var(--ink);color:var(--milk);transform:translateY(-4px)}
+.date-stamp.is-open .stamp-inner{border-color:#f3efe66b}
+.done-mark{position:absolute;right:5px;top:32px;transform:rotate(12deg);border:1px solid currentColor;width:23px;height:23px;border-radius:50%;display:none;align-items:center;justify-content:center;font-size:15px;color:var(--red)}
+.is-done .done-mark{display:flex}
+.rest-stamp .done-mark,.is-open .done-mark{color:var(--milk)}
+.day-panel[hidden]{display:none}
+.day-panel{margin-top:19px;border-top:2px solid var(--red);border-bottom:1px solid var(--line);padding:31px 62px 31px 32px;display:grid;grid-template-columns:100px 1fr;gap:35px;background:#eae5da;position:relative;animation:open-letter .25s ease-out}
+@keyframes open-letter{from{opacity:0;transform:translateY(-7px)}to{opacity:1;transform:translateY(0)}}
+.panel-date{display:flex;flex-direction:column;justify-content:center;align-items:center;border-right:1px solid var(--line);padding-right:28px;align-self:stretch;color:var(--red)}
+.panel-date>span{font:3.8rem/1.3 var(--serif);letter-spacing:-.06em}
+.panel-date small{font-size:.625rem;letter-spacing:.1em}
+.panel-body .eyebrow{font-size:.75rem;letter-spacing:.09em;margin-bottom:10px}
+.task-text{font-size:1.125rem;line-height:1.75;max-width:870px}
+.panel-actions{display:flex;align-items:center;gap:22px;margin-top:20px}
+.complete-button{background:transparent;border:1px solid var(--ink);padding:9px 16px;min-height:44px;font-size:.8125rem;line-height:1.5;transition:background .2s}
+.complete-button:hover,.complete-button[aria-pressed=true]{background:var(--ink);color:var(--milk)}
+.panel-note{font-size:.75rem;color:var(--muted)}
+.panel-close{position:absolute;top:12px;right:12px;font:30px/1 var(--sans);width:40px;height:40px;background:transparent;border:0;color:var(--muted)}
+.panel-close:hover{color:var(--red)}
+.finale{display:grid;grid-template-columns:220px 1fr 150px;align-items:center;gap:55px;position:relative;border-block:1px solid var(--ink);padding:45px 35px;margin-top:51px;background:repeating-linear-gradient(0deg,transparent 0 28px,#8e84770b 28px 29px)}
+.finale-stamp{transform:rotate(-5deg);filter:drop-shadow(3px 5px 3px #0000000c)}
+.final-date{--stamp-bg:var(--red);color:var(--milk)}
+.final-date .stamp-inner{min-height:215px;border-color:#e4b7a785;padding:14px}
+.final-date .date-number{font-size:6.25rem;margin-top:9px}
+.final-date:hover{--stamp-bg:var(--red-dark)}
+.finale-copy .eyebrow{color:var(--red);font-size:.75rem;letter-spacing:.12em;margin-bottom:17px}
+.finale-copy h2{font-size:2.9rem;line-height:1.35;letter-spacing:-.035em}
+.finale-copy>p:last-child{margin-top:19px;font-size:.875rem;color:var(--muted)}
+.finale-ornament{font:140px/1 Georgia,serif;color:var(--red);transform:rotate(14deg);text-align:center}
+.final-panel{grid-column:1/-1;width:100%;margin-top:0;background:var(--paper)}
+.calendar-footnote{display:flex;justify-content:space-between;gap:30px;font-size:.75rem;color:var(--muted);padding-block:19px}
+.calendar-footnote>span:last-child{color:var(--red);white-space:nowrap}
+.benefits{display:grid;grid-template-columns:1fr 1.6fr;gap:75px;padding-block:97px 100px}
+.benefits-title .eyebrow{margin-bottom:23px}
+.benefits-title h2{font-size:2.45rem;line-height:1.4;letter-spacing:-.025em}
+.benefits-title>p:last-child{font-size:.875rem;line-height:1.8;margin-top:23px;max-width:345px;color:var(--muted)}
+.benefits-columns{display:grid;grid-template-columns:1fr 1fr;gap:35px 36px;padding-top:4px}
+.benefits-columns article{border-top:1px solid var(--ink);padding-top:18px}
+.benefits-columns h3{font-size:1.25rem;line-height:1.5;color:var(--red);margin-bottom:12px}
+.benefits-columns p{font-size:.875rem;line-height:1.85}
+.rules-section{background:var(--ink);color:var(--milk);position:relative;padding-block:75px 70px;clip-path:polygon(0 0,3% .8%,7% .2%,11% .7%,15% .2%,20% .6%,25% .1%,30% .7%,35% .3%,40% .7%,45% .1%,50% .7%,55% .2%,60% .8%,65% .2%,70% .6%,75% 0,80% .8%,85% .3%,90% .6%,95% .2%,100% .6%,100% 99.4%,96% 99.8%,92% 99.3%,88% 100%,84% 99.5%,80% 99.9%,75% 99.3%,70% 100%,65% 99.4%,60% 100%,55% 99.4%,50% 100%,45% 99.5%,40% 99.9%,35% 99.3%,30% 100%,25% 99.4%,20% 99.9%,15% 99.3%,10% 100%,5% 99.4%,0 100%)}
+.rules-layout{display:grid;grid-template-columns:1fr 1.4fr;gap:100px}
+.rules-heading>.eyebrow{color:#d1beb2;margin-bottom:23px}
+.rules-heading h2{font-size:2.5rem;line-height:1.45;letter-spacing:-.03em}
+.rules-heading h2 em{color:var(--milk)}
+.rules-heading>p:not(.eyebrow){font-size:.875rem;line-height:1.8;margin-top:23px;max-width:325px;color:#d4d0c8}
+.rules-seal{display:table;transform:rotate(-8deg);border:1px solid #d2a69a;outline:1px solid #d2a69a;outline-offset:5px;color:#d2a69a;margin:49px 0 0 8px;padding:12px 23px;text-align:center;line-height:1.55;font-size:.8125rem;letter-spacing:.11em}
+.rules-seal s{opacity:.55;text-decoration-thickness:1px}
+.rules-list{list-style:none;padding:0;margin:0}
+.rules-list li{padding:18px 0;border-top:1px solid #f3efe634;display:grid;grid-template-columns:215px 1fr;gap:28px}
+.rules-list li:first-child{padding-top:0;border-top:0}
+.rules-list li:last-child{padding-bottom:0}
+.rules-list li>span{font-family:var(--serif);font-size:1.0625rem;line-height:1.65}
+.rules-list p{font-size:.8125rem;line-height:1.9;color:#d4d0c8}
+.closing{text-align:center;position:relative;padding-block:94px 83px}
+.closing>.eyebrow{margin-bottom:27px}
+.closing h2{font-size:4.7rem;line-height:1.3;letter-spacing:-.05em}
+.closing>p:not(.eyebrow){font-size:.9375rem;margin-top:22px}
+.closing .button{margin-top:27px}
+.closing-heart{position:absolute;font:125px/1 Georgia,serif;right:8%;top:145px;color:var(--red);transform:rotate(18deg)}
+.footer{border-top:1px solid var(--ink);padding-block:27px 35px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.footer>p{font-size:.75rem;color:var(--muted)}
+.footer>div{display:flex;gap:24px;font-size:.8125rem}
+.footer a:hover{color:var(--red)}
+.footer>span{font-size:.6875rem;letter-spacing:.08em;text-align:right}
+.noscript-note{padding:20px;border:1px solid var(--red);margin-block:20px}
+
+@media(min-width:1500px){.hero-first{font-size:145px}.hero-second{font-size:100px}.hero-art{max-width:430px}.portrait-image{height:325px}}
+@media(max-width:1150px){
+ .wrap{width:calc(100% - 72px)}.masthead{gap:25px}.masthead nav{gap:22px}.issue-date{display:none}
+ .hero{column-gap:20px;grid-template-columns:1.5fr 1fr}.hero-art{padding-left:32px}.portrait-image{height:285px}.portrait-stamp figcaption strong{font-size:1.3rem}.postmark{width:110px;height:110px;top:295px;left:-15px}.postmark b{font-size:1.5rem}.postmark span{font-size:.5rem}.postmark::after{width:42px;right:-37px;top:50px}.expert-caption{font-size:.6875rem}
+ .hero-bottom span+span::before{margin-right:20px}.hero-deck{font-size:1rem}.hero-action{gap:18px}.hero-action>span{font-size:.75rem}.button{padding-inline:22px}
+ .letter-layout,.rules-layout{gap:60px}.letter-heading h2{font-size:2.25rem}.letter-star{bottom:0}.section-intro h2{font-size:2.7rem}.section-intro>p{max-width:300px;font-size:.8125rem}
+ .dates-grid{gap:9px}.date-stamp{padding:8px}.stamp-inner{padding:7px;min-height:151px}.stamp-top{font-size:.5625rem}.stamp-top>span:last-child{font-size:.625rem}.date-number{font-size:3.7rem;margin-top:13px}.stamp-bottom{font-size:.5625rem}
+ .finale{gap:40px;grid-template-columns:190px 1fr 100px;padding-inline:25px}.finale-copy h2{font-size:2.5rem}.finale-ornament{font-size:110px}.benefits{gap:45px}.benefits-title h2{font-size:2rem}.benefits-columns{gap:28px}.rules-list li{grid-template-columns:175px 1fr;gap:20px}.rules-heading h2{font-size:2.15rem}.closing-heart{right:4%}
+}
+@media(max-width:900px){
+ .wrap{width:calc(100% - 48px)}.masthead{gap:25px;padding-block:19px}.edition{font-size:.5625rem;padding-left:22px}.masthead nav{font-size:.8125rem;gap:20px}
+ .hero{padding-top:38px;grid-template-columns:1.3fr 1fr;column-gap:18px}.hero-eyebrow{font-size:.625rem;letter-spacing:.08em;margin-bottom:24px;gap:8px}.little-star{font-size:20px}.hero-first{font-size:10vw}.hero-second{font-size:6.7vw}.hero-deck{font-size:.9375rem;margin-top:27px}.desktop-break{display:none}.hero-action{align-items:flex-start;flex-direction:column;gap:12px;margin-top:22px}.hero-action>span br{display:none}.hero-action>span{display:flex;gap:5px}.hero-action>span::after{content:''}
+ .hero-art{padding-left:20px;padding-top:13px}.portrait-stamp{padding:15px}.portrait-image{height:250px}.portrait-topline{font-size:.5rem}.portrait-stamp figcaption span{font-size:.5rem}.portrait-stamp figcaption strong{font-size:1.15rem}.portrait-stamp figcaption{padding-top:13px}.postmark{top:252px;left:-10px;width:99px;height:99px}.postmark b{font-size:1.25rem}.postmark span{font-size:.4375rem}.expert-caption{font-size:.625rem;margin-top:22px}.back-letter{left:0;bottom:90px;padding:20px}.back-letter span{font-size:9px}.hero-bottom{font-size:.625rem;letter-spacing:.05em;margin-top:30px}.hero-bottom span+span::before{font-size:12px;margin-right:15px}
+ .letter-section{margin-top:50px;margin-bottom:50px}.letter-layout{grid-template-columns:.9fr 1.25fr;gap:38px;padding-block:45px}.letter-heading .eyebrow{font-size:.6875rem}.letter-heading h2{font-size:1.9rem}.letter-body>p{font-size:.9375rem}.letter-body .letter-lead{font-size:1.08rem}.letter-star{bottom:30px;right:30px;font-size:60px}.letter-sign b{font-size:1.1rem}.letter-sign>span:first-child{font-size:.6875rem}
+ .section-intro{display:block}.section-intro>p{max-width:none;margin-top:16px}.section-intro>p br{display:none}.calendar-legend{gap:25px;font-size:.6875rem}.week-title{font-size:1.8rem}.dates-grid{gap:8px}.date-stamp{padding:7px}.stamp-inner{padding:7px 5px;min-height:132px}.stamp-top>span:first-child{display:none}.stamp-top{justify-content:center}.stamp-top>span:last-child{font-size:.6875rem}.date-number{font-size:3.2rem;margin-top:9px}.stamp-bottom{font-size:.5rem}.stamp-plus{font-size:1rem}.done-mark{width:18px;height:18px;top:24px;right:1px;font-size:12px}
+ .day-panel{padding:24px 48px 24px 22px;gap:20px;grid-template-columns:70px 1fr}.panel-date{padding-right:20px}.panel-date>span{font-size:2.8rem}.task-text{font-size:1rem}.panel-actions{flex-wrap:wrap;gap:10px}
+ .finale{grid-template-columns:160px 1fr 70px;gap:28px;padding:35px 20px}.final-date .stamp-inner{min-height:185px;padding:12px}.final-date .stamp-top{justify-content:space-between}.final-date .stamp-top>span:first-child{display:block}.final-date .date-number{font-size:5.2rem}.finale-copy h2{font-size:2rem}.finale-copy>p:last-child{font-size:.8125rem}.finale-ornament{font-size:80px}.calendar-footnote{display:block;font-size:.6875rem}.calendar-footnote>span{display:block;margin-bottom:5px}
+ .benefits{grid-template-columns:1fr;gap:35px;padding-block:55px 60px}.benefits-title{display:grid;grid-template-columns:1fr 1fr;column-gap:30px}.benefits-title>.eyebrow{grid-column:1/-1;margin-bottom:17px}.benefits-title>p:last-child{margin-top:0;align-self:center;max-width:none}.benefits-columns{gap:28px 35px}.rules-layout{grid-template-columns:.85fr 1.15fr;gap:40px}.rules-heading h2{font-size:1.85rem}.rules-heading>.eyebrow{font-size:.6875rem}.rules-list li{grid-template-columns:1fr;gap:6px;padding-block:13px}.rules-list li>span{font-size:1.05rem}.rules-section{padding-block:53px}.rules-seal{font-size:.75rem;padding-inline:15px}.closing{padding-block:64px}.closing h2{font-size:3.8rem}.closing-heart{font-size:88px;top:130px;right:3%}.footer>div{gap:10px;flex-direction:column}.footer>.brand{font-size:1.1rem}.footer>span{font-size:.5625rem}
+}
+@media(max-width:700px){
+ .wrap{width:calc(100% - 40px)}.masthead{padding-block:19px 16px;gap:15px}.brand{font-size:1.05rem}.edition{display:none}.masthead nav{gap:18px;font-size:.75rem}.masthead nav a{padding-block:6px}.masthead nav a:nth-child(2){display:none}
+ .hero{padding-top:32px;grid-template-columns:1fr}.hero-copy{padding-top:0}.hero-eyebrow{font-size:.6875rem;letter-spacing:.08em;margin-bottom:20px}.little-star{font-size:23px}.hero-first{font-size:clamp(79px,17vw,112px);line-height:1.15}.hero-second{font-size:clamp(54px,11.8vw,78px);margin-top:3px}.hero-deck{font-size:1rem;line-height:1.75;margin-top:28px;max-width:450px}.hero-action{flex-direction:row;align-items:center;margin-top:24px;gap:18px}.hero-action>span{display:block;font-size:.6875rem}.hero-action>span br{display:initial}.hero-action .button{font-size:.875rem;padding-inline:22px;min-height:50px}
+ .hero-art{justify-self:center;max-width:355px;padding:16px 12px 0 40px;margin-top:40px}.portrait-image{height:286px}.portrait-stamp{padding:18px}.portrait-topline{font-size:.5625rem}.portrait-stamp figcaption span{font-size:.5625rem}.portrait-stamp figcaption strong{font-size:1.45rem}.portrait-stamp figcaption{padding-top:15px}.back-letter{inset:7px 25px 68px 15px}.back-letter span{font-size:10px}.postmark{left:-5px;top:270px;width:113px;height:113px}.postmark b{font-size:1.55rem}.postmark span{font-size:.5rem}.postmark::after{width:40px;right:-35px;top:54px}.expert-caption{font-size:.6875rem;line-height:1.65;margin-top:25px;margin-right:0}
+ .hero-bottom{margin-top:31px;display:grid;grid-template-columns:1fr 1fr;padding-block:15px;gap:9px;font-size:.625rem;letter-spacing:.06em}.hero-bottom span+span::before{display:none}.hero-bottom span:nth-child(2){text-align:right}.hero-bottom span:last-child{grid-column:1/-1;color:var(--red);text-align:center;padding-top:9px;border-top:1px solid var(--line)}
+ .letter-section{margin-top:43px;margin-bottom:47px}.letter-layout{grid-template-columns:1fr;gap:24px;padding-block:41px}.letter-heading .eyebrow{margin-bottom:17px}.letter-heading h2{font-size:2rem;line-height:1.42;letter-spacing:-.025em}.letter-heading h2 br:nth-child(2){display:none}.letter-heading h2 em::before{content:' '}.letter-star{font-size:52px;right:9px;bottom:9px;display:none}.letter-body>p{font-size:1rem;line-height:1.8;margin-bottom:18px}.letter-body .letter-lead{font-size:1.12rem;line-height:1.65}.letter-sign{gap:8px;margin-top:23px;justify-content:flex-start}.letter-sign b{font-size:1.15rem}.letter-sign>span:first-child{font-size:.75rem}
+ .section-intro .eyebrow{font-size:.6875rem;letter-spacing:.09em;margin-bottom:15px}.section-intro h2{font-size:2.3rem;line-height:1.4;max-width:380px}.section-intro h2 em{display:block}.section-intro>p{font-size:.875rem;line-height:1.7;margin-top:16px}.section-intro>p br{display:block}.calendar-legend{display:grid;gap:9px;padding-block:14px;margin-top:22px;font-size:.75rem}.legend-stamp{width:15px;height:19px}
+ .week{padding-top:32px}.week-meta .eyebrow{font-size:.6875rem;letter-spacing:.08em}.week-range{font-size:.75rem}.week-title{font-size:1.7rem;line-height:1.45;margin-top:10px;margin-bottom:20px;max-width:300px}.dates-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 8px}.date-stamp{padding:7px}.stamp-inner{min-height:128px;padding:7px 4px}.stamp-top>span:last-child{font-size:.75rem}.date-number{font-size:3.3rem;margin-top:7px}.stamp-bottom{font-size:.5rem;letter-spacing:.025em;gap:2px}.stamp-plus,.stamp-bottom>span:last-child{font-size:1rem}.done-mark{width:16px;height:16px;top:27px;font-size:11px;right:-1px}
+ .day-panel{grid-template-columns:1fr;gap:12px;padding:25px 22px;margin-top:16px}.panel-date{flex-direction:row;justify-content:flex-start;gap:12px;padding:0;border:0;align-items:baseline}.panel-date>span{font-size:2.75rem;line-height:1.2}.panel-date small{font-size:.6875rem}.panel-body .eyebrow{font-size:.6875rem;margin-bottom:9px}.task-text{font-size:1rem;line-height:1.85}.panel-actions{flex-direction:column;align-items:flex-start;gap:11px}.complete-button{font-size:.8125rem}.panel-note{font-size:.75rem;line-height:1.65}.panel-close{top:13px;right:10px}
+ .finale{grid-template-columns:120px 1fr;gap:22px;padding:30px 2px 28px;margin-top:35px}.final-date{padding:9px}.final-date .stamp-inner{padding:9px 7px;min-height:159px}.final-date .stamp-top>span:first-child{font-size:.5rem}.final-date .stamp-top>span:last-child{font-size:.625rem}.final-date .date-number{font-size:4.4rem;margin-top:7px}.final-date .stamp-bottom{font-size:.5rem}.finale-copy .eyebrow{font-size:.625rem;letter-spacing:.06em;margin-bottom:11px}.finale-copy h2{font-size:1.6rem;line-height:1.4}.finale-copy>p:last-child{font-size:.75rem;line-height:1.7;margin-top:13px}.finale-copy>p:last-child br{display:none}.finale-ornament{display:none}.final-panel{grid-column:1/-1;padding-inline:20px;margin-top:0}.calendar-footnote{font-size:.75rem;line-height:1.7;padding-block:17px}.calendar-footnote>span:last-child{white-space:normal;margin-top:8px}
+ .benefits{padding-block:43px 50px;gap:28px}.benefits-title{display:block}.benefits-title .eyebrow{font-size:.6875rem;margin-bottom:18px}.benefits-title h2{font-size:2.15rem;line-height:1.45}.benefits-title>p:last-child{font-size:1rem;line-height:1.8;margin-top:20px}.benefits-columns{gap:26px 23px}.benefits-columns h3{font-size:1.1rem;line-height:1.5;margin-bottom:11px}.benefits-columns p{font-size:.875rem;line-height:1.8}.benefits-columns article{padding-top:15px}
+ .rules-layout{grid-template-columns:1fr;gap:33px}.rules-section{padding-block:46px}.rules-heading h2{font-size:2rem;line-height:1.5}.rules-heading>.eyebrow{font-size:.6875rem;margin-bottom:19px}.rules-heading>p:not(.eyebrow){font-size:.9375rem;margin-top:18px}.rules-seal{display:none}.rules-list li{padding-block:18px;gap:8px}.rules-list li>span{font-size:1.2rem}.rules-list p{font-size:.9375rem;line-height:1.8;max-width:480px}
+ .closing{padding-block:55px 50px}.closing>.eyebrow{font-size:.6875rem;letter-spacing:.09em;margin-bottom:20px}.closing h2{font-size:2.85rem;line-height:1.4;letter-spacing:-.045em}.closing>p:not(.eyebrow){font-size:.9375rem;line-height:1.8;margin-top:19px}.closing .button{margin-top:23px;font-size:.875rem}.closing-heart{display:none}.footer{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding-block:25px}.footer>p{text-align:right;font-size:.6875rem}.footer>div{font-size:.8125rem;gap:9px}.footer>span{font-size:.625rem}.footer>.brand{font-size:1.125rem}
+}
+@media(max-width:370px){.wrap{width:calc(100% - 32px)}.masthead nav{gap:14px}.hero-eyebrow{font-size:.625rem}.hero-first{font-size:78px}.hero-second{font-size:51px}.hero-action{gap:12px}.hero-action .button{padding-inline:17px}.hero-art{max-width:290px;padding-left:31px}.portrait-image{height:252px}.portrait-stamp figcaption strong{font-size:1.2rem}.postmark{width:96px;height:96px;top:250px;left:-5px}.postmark b{font-size:1.25rem}.postmark span{font-size:.4375rem}.dates-grid{gap:9px 6px}.date-stamp{padding:6px}.stamp-inner{min-height:118px;padding-inline:3px}.date-number{font-size:2.8rem}.stamp-bottom{font-size:.4375rem}.finale{grid-template-columns:108px 1fr;gap:16px}.finale-copy h2{font-size:1.4rem}.final-date .stamp-inner{padding-inline:6px}.benefits-columns{grid-template-columns:1fr}.closing h2{font-size:2.5rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+.stamp-bottom{font-size:.875rem;letter-spacing:0}
+.stamp-top{font-size:.6875rem}
+.stamp-top>span:last-child{font-size:.875rem}
+.hero-action>span,.expert-caption{font-size:.8125rem}
+.hero-bottom,.calendar-legend,.calendar-footnote,.panel-note{font-size:.8125rem}
+.section-intro>p,.benefits-title>p:last-child,.benefits-columns p,.rules-heading>p:not(.eyebrow),.rules-list p{font-size:1rem}
+.complete-button{font-size:.875rem}
+.masthead nav{font-size:.875rem}
+.final-date .stamp-bottom{font-size:.875rem}
+@media(max-width:1150px){.hero-bottom{font-size:.6875rem}.stamp-top>span:first-child{display:none}.stamp-top{justify-content:center}.final-date .stamp-top{justify-content:space-between}.final-date .stamp-top>span:first-child{display:block}}
+@media(max-width:900px){.dates-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.stamp-inner{min-height:155px;padding:10px}.date-number{font-size:3.75rem}.stamp-top{justify-content:space-between}.stamp-top>span:first-child{display:block}.expert-caption{font-size:.75rem}.hero-action>span{font-size:.75rem}.hero-bottom{font-size:.625rem}.final-date .stamp-top>span:first-child{font-size:.625rem}.final-date .stamp-top>span:last-child{font-size:.75rem}}
+@media(max-width:700px){.dates-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.stamp-inner{min-height:145px;padding:9px 7px}.stamp-top>span:first-child{display:none}.stamp-top{justify-content:center}.date-number{font-size:3.5rem;margin-top:8px}.final-date .stamp-top>span:first-child{display:none}.final-date .stamp-top{justify-content:center}.final-date .stamp-bottom{font-size:.75rem}.expert-caption{font-size:.75rem}.hero-action>span{font-size:.75rem}.masthead nav{font-size:.875rem;gap:15px}.hero-bottom{font-size:.6875rem}.calendar-footnote{font-size:.8125rem}.footer>div{font-size:.875rem}.finale-copy>p:last-child{font-size:.875rem}}
+@media(max-width:370px){.dates-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stamp-inner{min-height:150px;padding:10px}.stamp-top{justify-content:space-between}.stamp-top>span:first-child{display:block}.date-number{font-size:3.6rem}}
+.little-star,.letter-star,.finale-ornament{display:inline-block;font-size:0;background:var(--red);mask:url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cGF0aCBkPSJNNTAgMCA1NiAzNCA4NSAxNSA2NiA0NCAxMDAgNTAgNjYgNTYgODUgODUgNTYgNjYgNTAgMTAwIDQ0IDY2IDE1IDg1IDM0IDU2IDAgNTAgMzQgNDQgMTUgMTUgNDQgMzRaIiBmaWxsPSJibGFjayIvPjwvc3ZnPg==') center/contain no-repeat;flex-shrink:0}
+.little-star{width:26px;height:26px}
+.letter-star{width:74px;height:74px}
+.finale-ornament{width:140px;height:140px}
+.hero-bottom span+span::before{content:'';display:inline-block;width:15px;height:15px;vertical-align:-2px;background:var(--red);mask:url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cGF0aCBkPSJNNTAgMCA1NiAzNCA4NSAxNSA2NiA0NCAxMDAgNTAgNjYgNTYgODUgODUgNTYgNjYgNTAgMTAwIDQ0IDY2IDE1IDg1IDM0IDU2IDAgNTAgMzQgNDQgMTUgMTUgNDQgMzRaIiBmaWxsPSJibGFjayIvPjwvc3ZnPg==') center/contain no-repeat}
+.final-date .done-mark{color:var(--milk)}
+@media(max-width:1150px){.finale-ornament{width:100px;height:100px}}
+@media(max-width:900px){.little-star{width:20px;height:20px}.letter-star{width:60px;height:60px}.finale-ornament{width:70px;height:70px}.hero-bottom span+span::before{width:12px;height:12px}}
+@media(max-width:700px){.little-star{width:22px;height:22px}.letter-star,.finale-ornament,.hero-bottom span+span::before{display:none}}
+
+</style>
+  
+</head>
+<body>
+  <a class="skip-link" href="#calendar">Перейти к календарю</a>
+  <header class="masthead wrap">
+    <a class="brand" href="#top" aria-label="Код Легенды — к началу">КОД <span>ЛЕГЕНДЫ</span></a>
+    <span class="edition">ПРЕДНОВОГОДНИЙ<br>СПЕЦИАЛЬНЫЙ ВЫПУСК</span>
+    <nav aria-label="Основная навигация"><a href="#calendar">Календарь</a><a href="#letter">От Аны</a><a href="#rules">Правила</a></nav>
+    <span class="issue-date">ДЕКАБРЬ / 2026</span>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow hero-eyebrow"><span class="little-star" aria-hidden="true">✳</span> АДВЕНТ-КАЛЕНДАРЬ ДЛЯ ЖЕНЩИН 30+</p>
+        <h1 id="hero-title"><span class="hero-first">21 день</span><span class="hero-second">до <em>лёгкости</em></span></h1>
+        <p class="hero-deck">В новый год — со свободным пространством,<br class="desktop-break"> ясной головой и&nbsp;силами на&nbsp;свои желания.</p>
+        <div class="hero-action"><a class="button primary" href="#calendar">Открыть календарь</a><span>10–31 декабря<br>С заботой о себе</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="back-letter" aria-hidden="true"><span>Кому: себе, любимой</span><i>В новый год<br>берём лёгкость.</i><span>Декабрь, с любовью</span></div>
+        <figure class="portrait-stamp">
+          <div class="portrait-topline"><span>КОД ЛЕГЕНДЫ</span><span>2026</span></div>
+          <div class="portrait-image"><img src="image1.png" alt="Ана Мавричева" width="1920" height="1560" fetchpriority="high"></div>
+          <figcaption><span>ВАМ ДАРИТ ПОДАРКИ</span><strong>Ана Мавричева</strong></figcaption>
+        </figure>
+        <div class="postmark" aria-hidden="true"><span>ПОЧТА ЛЁГКОСТИ</span><b>10 — 31</b><span>ДЕКАБРЯ · 2026</span></div>
+        <p class="expert-caption">Эксперт по личному бренду,<br>автор 4 книг, создатель «Кода Легенды»</p>
+      </div>
+      <div class="hero-bottom"><span>21 ДЕНЬ МАЛЕНЬКИХ ШАГОВ</span><span>15–20 МИНУТ В ДЕНЬ</span><span>31 ДЕКАБРЯ — ДЛЯ СЕБЯ</span></div>
+    </section>
+
+    <section class="letter-section" id="letter" aria-labelledby="letter-title">
+      <div class="letter-layout wrap">
+        <div class="letter-heading"><p class="eyebrow">ЛИЧНОЕ ПИСЬМО ОТ АНЫ</p><h2 id="letter-title">Девочки,<br>в декабре<br> можно <em>выдохнуть.</em></h2><span class="letter-star" aria-hidden="true">✳</span></div>
+        <div class="letter-body"><p class="letter-lead">Закрыть все дела. Всем купить подарки. Стать лучшей версией себя к&nbsp;31&nbsp;декабря. Девочки, а жить когда?)</p><p>Я дарю вам этот адвент, чтобы в предновогоднем списке дел наконец-то появились вы. Ваше время, ваши желания и&nbsp;ваша энергия.</p><p>Каждый день открывайте новую дату. Внутри — маленький шаг: освободить одну полку, закрыть бытовой вопрос или просто отдохнуть. Всего 15–20 минут. А&nbsp;по&nbsp;воскресеньям — обязательный выходной.</p><p>Давайте оставим в уходящем году лишнее. И&nbsp;освободим место для той жизни, которую хочется жить.</p><div class="letter-sign"><span>С любовью,</span><b>Ана Мавричева</b><span class="heart" aria-hidden="true">♡</span></div></div>
+      </div>
+    </section>
+
+    <section class="calendar-section wrap" id="calendar" aria-labelledby="calendar-title">
+      <div class="section-intro"><div><p class="eyebrow red">ВАШ ПРЕДНОВОГОДНИЙ ПОДАРОК</p><h2 id="calendar-title">Календарь <em>лёгкости</em></h2></div><p>Нажмите на дату, чтобы открыть задание.<br>Один день. Один небольшой шаг. В&nbsp;своём ритме.</p></div>
+      <div class="calendar-legend"><span><i class="legend-stamp" aria-hidden="true"></i> Дата — это маленькое письмо для вас</span><span><i class="legend-stamp rest" aria-hidden="true"></i> Воскресенье — отдыхаем</span></div>
+      <noscript><p class="noscript-note">Чтобы открывать задания по датам, включите JavaScript в браузере.</p></noscript>
+      <div id="calendar-weeks"></div>
+
+      <section class="finale" aria-labelledby="finale-title">
+        <div class="finale-stamp"><button class="date-stamp final-date" id="date-31" type="button" aria-expanded="false" aria-controls="panel-31" aria-label="Открыть 31 декабря"><span class="stamp-inner"><span class="stamp-top"><span>ДЕКАБРЬ</span><span>ЧТ</span></span><span class="date-number">31</span><span class="stamp-bottom">Открыть <span aria-hidden="true">+</span></span><span class="done-mark" aria-hidden="true">✓</span></span></button></div>
+        <div class="finale-copy"><p class="eyebrow">ОСОБЕННЫЙ ДЕНЬ</p><h2 id="finale-title">А сегодня —<br><em>только для себя.</em></h2><p>Последнее письмо этого декабря.<br>Откройте его и разрешите себе праздник.</p></div><div class="finale-ornament" aria-hidden="true">✳</div>
+        <div class="day-panel final-panel" id="panel-31" hidden></div>
+      </section>
+      <div class="calendar-footnote"><span>Пропустили день? Просто продолжайте с той даты, на которой вы сейчас.</span><span>Декабрь — ваш. Темп — тоже.</span></div>
+    </section>
+
+    <section class="benefits wrap" aria-labelledby="benefits-title">
+      <div class="benefits-title"><p class="eyebrow red">ЧТО МЫ ЗАБИРАЕМ С СОБОЙ</p><h2 id="benefits-title">Меньше лишнего.<br><em>Больше жизни.</em></h2><p>Маленькие завершённые дела освобождают место. В&nbsp;доме, в&nbsp;голове и&nbsp;в&nbsp;вашем декабре.</p></div>
+      <div class="benefits-columns"><article><h3>Тишина в голове</h3><p>Накопившиеся бытовые дела перестают забирать внимание. Меньше визуального шума — больше внутреннего спокойствия.</p></article><article><h3>Время и деньги</h3><p>Вещи проще найти, запасы — увидеть. Меньше повторных покупок и&nbsp;времени, потраченного на&nbsp;повседневные мелочи.</p></article><article><h3>Опора на себя</h3><p>Каждый небольшой шаг напоминает: менять свою жизнь можно постепенно, не&nbsp;дожидаясь понедельника или нового года.</p></article><article><h3>Энергия на важное</h3><p>Заботиться о себе можно без истощения. Пусть остаются силы на&nbsp;семью, отношения, любимые занятия и&nbsp;собственные желания.</p></article></div>
+    </section>
+
+    <section class="rules-section" id="rules" aria-labelledby="rules-title"><div class="rules-layout wrap">
+      <div class="rules-heading"><p class="eyebrow">ДОГОВОРИМСЯ НА БЕРЕГУ</p><h2 id="rules-title">Пять правил<br><em>лёгкого декабря</em></h2><p>Этот адвент — про пространство и&nbsp;образ жизни, в&nbsp;которых вам комфортно.</p><div class="rules-seal" aria-hidden="true">ИДЕАЛЬНОСТЬ<br><s>ОБЯЗАТЕЛЬНА</s><br>ОТМЕНЯЕТСЯ</div></div>
+      <ul class="rules-list"><li><span>До 20 минут</span><p>Не больше 20 минут активного времени в&nbsp;день. Остальное можно разделить на&nbsp;этапы или делегировать.</p></li><li><span>Воскресенье — выходной</span><p>Отдых — обязательная часть календаря. Без «сначала всё доделаю».</p></li><li><span>Пропустили — идём дальше</span><p>Не наверстываем задания и&nbsp;не&nbsp;ругаем себя.</p></li><li><span>Делегировать можно</span><p>Всё, что можно передать другим, передаём. Просить о&nbsp;помощи — тоже забота о&nbsp;себе.</p></li><li><span>Достаточно — уже хорошо</span><p>Не стремимся к идеалу. Выбираем то, что делает жизнь комфортнее.</p></li></ul>
+    </div></section>
+
+    <section class="closing wrap" aria-labelledby="closing-title"><p class="eyebrow red">В НОВЫЙ ГОД БЕРЁМ ГЛАВНОЕ</p><h2 id="closing-title">Лёгкость.<br>И желание <em>жить.</em></h2><p>Пусть в вашем декабре останется место для вас.</p><a class="button primary" href="#calendar">Вернуться к календарю</a><span class="closing-heart" aria-hidden="true">♡</span></section>
+  </main>
+  <footer class="footer wrap"><a class="brand" href="#top">КОД <span>ЛЕГЕНДЫ</span></a><p>Предновогодний подарок<br>от Аны Мавричевой</p><div><a href="https://t.me/anamavricheva" target="_blank" rel="noopener noreferrer">Telegram Аны</a><a href="https://mavricheva.ru/" target="_blank" rel="noopener noreferrer">Об эксперте</a></div><span>С ЗАБОТОЙ О ВАС<br>ДЕКАБРЬ · 2026</span></footer>
+  <div class="sr-only" id="calendar-status" aria-live="polite"></div>
+<script>
+'use strict';
+
+const weeks = [
+  {label:'Первая неделя', title:'Освобождаем пространство', range:'10–16 декабря', days:[
+    [10,'ЧТ','Перебираем одежду, обувь и сумки. Отбираем ненужные вещи и то, что требует ремонта.'],
+    [11,'ПТ','Отдаём вещи в ремонт и химчистку, заказываем новогодние подарки.'],
+    [12,'СБ','Наряжаем ёлку и украшаем дом.'],
+    [13,'ВС','Смотрим новогодний фильм, пьём какао и отдыхаем.'],
+    [14,'ПН','Разбираем косметичку и одну полку в ванной, выбрасываем просроченное.'],
+    [15,'ВТ','Перебираем нижнее бельё и носки.'],
+    [16,'СР','Перебираем постельное бельё и полотенца.']
+  ]},
+  {label:'Вторая неделя', title:'Создаём комфорт', range:'17–23 декабря', days:[
+    [17,'ЧТ','Проверяем сроки годности лекарств в домашней аптечке.'],
+    [18,'ПТ','Проверяем платные подписки и отключаем ненужные.'],
+    [19,'СБ','Чистим стиральную машину.'],
+    [20,'ВС','Неспешно завтракаем, гуляем и наслаждаемся новогодней атмосферой.'],
+    [21,'ПН','Перебираем крупы и специи, проверяем запасы продуктов.'],
+    [22,'ВТ','Разбираем посуду и контейнеры.'],
+    [23,'СР','Разбираем один ящик, в котором постоянно скапливаются разные мелочи.']
+  ]},
+  {label:'Третья неделя', title:'Готовимся к новому', range:'24–30 декабря', days:[
+    [24,'ЧТ','Упаковываем новогодние подарки.'],
+    [25,'ПТ','Приводим в порядок плиту и духовку. При необходимости делегируем.'],
+    [26,'СБ','Освобождаем место в холодильнике, составляем новогоднее меню и закупаем продукты длительного хранения.'],
+    [27,'ВС','Устраиваем домашний СПА, отдыхаем и заботимся о себе.'],
+    [28,'ПН','Удаляем ненужные фотографии, скриншоты и приложения с телефона.'],
+    [29,'ВТ','Проводим лёгкую уборку всей семьёй или пользуемся услугами клининга.'],
+    [30,'СР','Застилаем красивое постельное бельё, готовим праздничный наряд и завершаем необходимые покупки.']
+  ]}
+];
+const finalTask = 'Высыпаемся, красиво завтракаем, ухаживаем за собой, наряжаемся, слушаем любимую музыку, проводим время с близкими и наслаждаемся праздником. Никаких разборов шкафов, генеральных уборок и попыток в последний момент начать новую жизнь.';
+const storageKey = 'ana-advent-december-2026-done';
+let done = new Set();
+try { const stored = JSON.parse(localStorage.getItem(storageKey) || '[]'); if (Array.isArray(stored)) done = new Set(stored.filter(n => Number.isInteger(n) && n >= 10 && n <= 31)); } catch {}
+
+const root = document.getElementById('calendar-weeks');
+const text = (tag, cls, value) => {const e=document.createElement(tag);if(cls)e.className=cls;if(value!==undefined)e.textContent=value;return e;};
+
+function renderStamp(day, weekIndex) {
+  const [date, weekday] = day;
+  const button = text('button', `date-stamp${weekday==='ВС'?' rest-stamp':''}`);
+  button.type = 'button';button.id=`date-${date}`;button.dataset.date=date;
+  button.setAttribute('aria-expanded','false');button.setAttribute('aria-controls',`panel-week-${weekIndex}`);
+  button.setAttribute('aria-label',`Открыть ${date} декабря${weekday==='ВС'?', день отдыха':''}`);
+  const inner=text('span','stamp-inner');
+  const top=text('span','stamp-top');top.append(text('span','','ДЕКАБРЬ'),text('span','',weekday));
+  const number=text('span','date-number',String(date));
+  const bottom=text('span','stamp-bottom');bottom.append(text('span','stamp-action','Открыть'),text('span','stamp-plus','+'));
+  const mark=text('span','done-mark','✓');mark.setAttribute('aria-hidden','true');
+  inner.append(top,number,bottom,mark);button.append(inner);button.classList.toggle('is-done',done.has(date));
+  button.addEventListener('click',()=>toggleDay(button,day,weekIndex));
+  return button;
+}
+
+weeks.forEach((week,index)=>{
+  const section=text('section','week');section.setAttribute('aria-labelledby',`week-title-${index}`);
+  const meta=text('div','week-meta');meta.append(text('p','eyebrow',week.label),text('span','week-range',week.range));
+  const heading=text('h3','week-title',week.title);heading.id=`week-title-${index}`;
+  const grid=text('div','dates-grid');week.days.forEach(day=>grid.append(renderStamp(day,index)));
+  const panel=text('div','day-panel');panel.id=`panel-week-${index}`;panel.hidden=true;panel.setAttribute('role','region');
+  section.append(meta,heading,grid,panel);root.append(section);
+});
+
+function closePanel(panel,scope){
+  panel.hidden=true;panel.replaceChildren();
+  scope.querySelectorAll('.date-stamp').forEach(button=>{
+    button.setAttribute('aria-expanded','false');button.classList.remove('is-open');
+    const action=button.querySelector('.stamp-action');if(action)action.textContent='Открыть';
+    const plus=button.querySelector('.stamp-plus');if(plus)plus.textContent='+';
+  });
+}
+
+function populatePanel(panel,date,task,isRest,button){
+  panel.replaceChildren();
+  const number=text('div','panel-date');number.append(text('span','',String(date)),text('small','','ДЕКАБРЯ'));
+  const body=text('div','panel-body');
+  const label=text('p','eyebrow red',date===31?'День для себя':isRest?'Воскресенье. Отдыхаем.':'Ваш маленький шаг');
+  const desc=text('p','task-text',task);desc.id=`task-${date}`;
+  const actions=text('div','panel-actions');
+  const complete=text('button','complete-button');complete.type='button';complete.setAttribute('aria-pressed',String(done.has(date)));
+  function updateComplete(){complete.textContent=done.has(date)?'✓  Отмечено для себя':(isRest||date===31?'Отметить день для себя':'Отметить как сделано');complete.setAttribute('aria-pressed',String(done.has(date)));button.classList.toggle('is-done',done.has(date));}
+  updateComplete();
+  complete.addEventListener('click',()=>{done.has(date)?done.delete(date):done.add(date);try{localStorage.setItem(storageKey,JSON.stringify([...done]));}catch{}updateComplete();document.getElementById('calendar-status').textContent=done.has(date)?`${date} декабря отмечено.`:`Отметка за ${date} декабря снята.`;});
+  const note=text('span','panel-note',isRest||date===31?'Отдых — тоже важный шаг.':'20 минут достаточно. Остальное — по желанию.');
+  actions.append(complete,note);body.append(label,desc,actions);
+  const close=text('button','panel-close','×');close.type='button';close.setAttribute('aria-label','Свернуть задание');close.addEventListener('click',()=>{button.click();button.focus({preventScroll:true});});
+  panel.append(number,body,close);panel.setAttribute('aria-labelledby',`date-${date}`);panel.hidden=false;
+  document.getElementById('calendar-status').textContent=`Открыто ${date} декабря. ${task}`;
+}
+
+function toggleDay(button,day,index){
+  const panel=document.getElementById(`panel-week-${index}`);const section=button.closest('.week');
+  const wasOpen=button.getAttribute('aria-expanded')==='true';closePanel(panel,section);
+  if(wasOpen)return;
+  button.setAttribute('aria-expanded','true');button.classList.add('is-open');button.querySelector('.stamp-action').textContent='Закрыть';button.querySelector('.stamp-plus').textContent='−';
+  populatePanel(panel,day[0],day[2],day[1]==='ВС',button);
+  if(window.matchMedia('(max-width: 700px)').matches)panel.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'nearest'});
+}
+
+const finalButton=document.getElementById('date-31');
+finalButton.classList.toggle('is-done',done.has(31));
+finalButton.addEventListener('click',()=>{
+  const panel=document.getElementById('panel-31');const wasOpen=finalButton.getAttribute('aria-expanded')==='true';
+  finalButton.setAttribute('aria-expanded',String(!wasOpen));finalButton.classList.toggle('is-open',!wasOpen);
+  finalButton.querySelector('.stamp-bottom').replaceChildren(text('span','',wasOpen?'Открыть':'Закрыть'),text('span','',wasOpen?'+':'−'));
+  if(wasOpen){panel.hidden=true;panel.replaceChildren();return;}populatePanel(panel,31,finalTask,true,finalButton);
+});
+
+document.addEventListener('keydown',event=>{
+  if(event.key!=='Escape')return;
+  const openButton=document.querySelector('.date-stamp[aria-expanded="true"]:focus') || document.activeElement?.closest('.day-panel')?.parentElement?.querySelector('.date-stamp[aria-expanded="true"]');
+  if(openButton){openButton.click();openButton.focus({preventScroll:true});}
+});
+
+</script>
+</body>
+</html>
